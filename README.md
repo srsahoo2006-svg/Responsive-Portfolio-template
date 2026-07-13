@@ -75,7 +75,8 @@ Perfect for developers, designers, or students who want a lightweight portfolio 
 
 ```bash
 https://github.com/srsahoo2006-svg/Responsive-Portfolio-template.git
-cd <your-repo-name>
+cd Responsive-Portfolio-template 
+
 ```
 
 ### 2. Open it locally
